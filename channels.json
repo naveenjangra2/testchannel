@@ -6,6 +6,12 @@
         "playingUrl":"https://ikbir.in-maa-1.linodeobjects.com/jaspalzeetest/dash/manifest.mpd",
         "bannerUrl":"https://images.kableone.com/Images/TVImages/TVChannel/SagaHaryanvi_450X250_02_1fbf.jpg",
         "licenseUrl":"https://dshl787v.anycast.nagra.com/DSHL787V/wvls/contentlicenseservice/v1/licenses"
+        },
+        {
+            "name":"Saga Music Haryanvi",
+        "playingUrl":"https://ikbir.in-maa-1.linodeobjects.com/jaspalzeetest/dash/manifest.mpd",
+        "bannerUrl":"https://images.kableone.com/Images/TVImages/TVChannel/SagaHaryanvi_450X250_02_1fbf.jpg",
+        "licenseUrl":"https://dshl787v.anycast.nagra.com/DSHL787V/wvls/contentlicenseservice/v1/licenses"
         }
     ]
 }
