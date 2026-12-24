@@ -1,0 +1,207 @@
+{
+  "isSuccess": true,
+  "message": "Success From Cache",
+  "statusCode": 0,
+  "userID": 0,
+  "licenseUrl":"https://dshl787v.anycast.nagra.com/DSHL787V/wvls/contentlicenseservice/v1/licenses",
+  "token":"eyJraWQiOiI3ODc1MjciLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ2ZXIiOiIxLjAiLCJ0eXAiOiJDb250ZW50QXV0aFoiLCJleHAiOjE4MDA2ODkxMzQsImNvbnRlbnRSaWdodHMiOlt7ImNvbnRlbnRJZCI6InZvZF8wMSIsInVzYWdlUnVsZXNQcm9maWxlSWQiOiJUZXN0In1dfQ.BUpQIZGr37hRqvwvt4uxXY7tb996N_EXJFTnO6DjAG0",
+  "data": {
+    "selectedCategoryId": 7,
+    "banners": [
+      {
+        "id": 9,
+        "tvId": 59,
+        "channelHandle": "Saga-Hits-Movie",
+        "name": "Saga Hits Movie",
+        "bannerImage": "https://images.kableone.com/Images/ZeeT/img30.jpg",
+        "bannerDescription": null,
+        "bannerName": null,
+        "isReminder": false,
+        "isClickable": true,
+        "showTime": "2026-07-17T14:00:00",
+        "source": "Mobile",
+        "logo": null
+      },
+      {
+        "id": 1020,
+        "tvId": 52,
+        "channelHandle": "Saga-Hits-Movie",
+        "name": "Saga Hits Movie",
+        "bannerImage": "https://images.kableone.com/Images/ZeeT/img31.jpg",
+        "bannerDescription": null,
+        "bannerName": null,
+        "isReminder": false,
+        "isClickable": false,
+        "showTime": "2026-07-17T14:00:00",
+        "source": "Mobile",
+        "logo": null
+      },
+      {
+        "id": 1023,
+        "tvId": 50,
+        "channelHandle": "Panjab-Tv",
+        "name": "Panjab Tv",
+        "bannerImage": "https://images.kableone.com/Images/ZeeT/img32.jpg",
+        "bannerDescription": null,
+        "bannerName": null,
+        "isReminder": false,
+        "isClickable": true,
+        "showTime": "2026-07-09T13:00:00",
+        "source": "Mobile",
+        "logo": "https://images.kableone.com/Images/"
+      }
+    ],
+    "allChannelCategory": true,
+    "categories": [
+      {
+        "id": 7,
+        "category": "Movies",
+        "imagePath": "https://images.kableone.com/Images/ChannelCategory/News_23f9.jpeg",
+        "channels": [
+          {
+            "id": 500,
+            "category": 7,
+            "name": "DRM Channel 1",
+            "allcategorypriority": 1,
+            "country": "India",
+            "countryLogo": "https://images.kableone.com/Images/Country/IN.png",
+            "image": "https://images.kableone.com/Images/TVImages/TVChannel/SagaMusic_450X250_02_7c50.jpg",
+            "url": "https://ikbir.in-maa-1.linodeobjects.com/sagaharyanvidrm/wv_dash/dash.mpd",
+            "shareUrl": "https://www.kableone.com/LiveTV/WatchLiveTVChannel/ZeeBangla",
+            "channelHandle": "DRMChannel",
+            "description": "TV9 Bharatvarsh: India’s leading Hindi news channel delivering fast, credible, and impactful national and global news with a strong perspective and sharp, viewer-focused storytelling.",
+            "isNotPlaying": null,
+            "isFree": true,
+            "lsImage": "https://images.kableone.com/Images/TVImages/TVChannel/TVThumbnail450x250.jpg_6121.jpeg",
+            "logoImage": null,
+            "programmes": [
+              {
+                "id": 588726,
+                "programmeId": 1427,
+                "tvId": 500,
+                "tvName": "DRM Channel 1",
+                "name": null,
+                "programmeName": "DRM Channel",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T06:30:00",
+                "toDate": "2026-08-31T07:00:00",
+                "title": "DRM Channel 1"
+              },
+              {
+                "id": 588727,
+                "programmeId": 1414,
+                "tvId": 500,
+                "tvName": "DRM Channel 1",
+                "name": null,
+                "programmeName": "DRM Channel",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T07:00:00",
+                "toDate": "2026-08-31T08:00:00",
+                "title": "DRM Channel 1"
+              },
+              {
+                "id": 588728,
+                "programmeId": 1415,
+                "tvId": 500,
+                "tvName": "DRM Channel 1",
+                "name": null,
+                "programmeName": "DRM Channel",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T08:00:00",
+                "toDate": "2026-08-31T08:30:00",
+                "title": "DRM Channel 1"
+              },
+              {
+                "id": 588729,
+                "programmeId": 1428,
+                "tvId": 500,
+                "tvName": "DRM Channel 1",
+                "name": null,
+                "programmeName": "DRM Channel",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T08:30:00",
+                "toDate": "2026-08-31T09:00:00",
+                "title": "Studio B: Unscripted"
+              }
+            ]
+          },
+          {
+            "id": 501,
+            "category": 7,
+            "name": "DRM Channel 2",
+            "allcategorypriority": 1,
+            "country": "India",
+            "countryLogo": "https://images.kableone.com/Images/Country/IN.png",
+            "image": "https://images.kableone.com/Images/TVImages/TVChannel/FilmyGaane_b9c3.png",
+            "url": "https://ikbir.in-maa-1.linodeobjects.com/ghaintpunjabdrm/wv_dash/dash.mpd",
+            "shareUrl": "https://www.kableone.com/LiveTV/WatchLiveTVChannel/ZeeBangla",
+            "channelHandle": "DRMChannel",
+            "description": "TV9 Bharatvarsh: India’s leading Hindi news channel delivering fast, credible, and impactful national and global news with a strong perspective and sharp, viewer-focused storytelling.",
+            "isNotPlaying": null,
+            "isFree": true,
+            "lsImage": "https://images.kableone.com/Images/TVImages/TVChannel/TVThumbnail450x250.jpg_6121.jpeg",
+            "logoImage": null,
+            "programmes": [
+              {
+                "id": 588726,
+                "programmeId": 1427,
+                "tvId": 501,
+                "tvName": "DRM Channel 2",
+                "name": null,
+                "programmeName": "DRM Channel 2",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T06:30:00",
+                "toDate": "2026-08-31T07:00:00",
+                "title": "DRM Channel 2"
+              },
+              {
+                "id": 588727,
+                "programmeId": 1414,
+                "tvId": 501,
+                "tvName": "DRM Channel 2",
+                "name": null,
+                "programmeName": "DRM Channel",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T07:00:00",
+                "toDate": "2026-08-31T08:00:00",
+                "title": "DRM Channel 2"
+              },
+              {
+                "id": 588728,
+                "programmeId": 1415,
+                "tvId": 501,
+                "tvName": "DRM Channel 2",
+                "name": null,
+                "programmeName": "DRM Channel 2",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T08:00:00",
+                "toDate": "2026-08-31T08:30:00",
+                "title": "DRM Channel 2"
+              },
+              {
+                "id": 588729,
+                "programmeId": 1428,
+                "tvId": 501,
+                "tvName": "DRM Channel 2",
+                "name": null,
+                "programmeName": "DRM Channel 2",
+                "url": "https://images.kableone.com/Images/ZeeT/img3.jpg",
+                "tokenId": null,
+                "fromDate": "2026-08-31T08:30:00",
+                "toDate": "2026-08-31T09:00:00",
+                "title": "Studio B: Unscripted"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
