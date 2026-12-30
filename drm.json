@@ -148,7 +148,7 @@
             "description": "TV9 Bharatvarsh: India’s leading Hindi news channel delivering fast, credible, and impactful national and global news with a strong perspective and sharp, viewer-focused storytelling.",
             "isNotPlaying": null,
             "isFree": true,
-            "TokenURL":"https://mw.integra.nagra.com/preauthtoken?contentId=50&contentType=LIVE&uriProfileId=FREE_USAGE&licenseDuration=PT5H&playbackDuration=PT1H",
+            "TokenURL":"https://mw.integra.nagra.com/preauthtoken?contentId=50&contentType=LIVE&uriProfileId=FREE_USAGE&licenseDuration=PT5H&playbackDuration=PT24H",
             "lsImage": "https://images.kableone.com/Images/TVImages/TVChannel/TVThumbnail450x250.jpg_6121.jpeg",
             "logoImage": null,
             "programmes": [
